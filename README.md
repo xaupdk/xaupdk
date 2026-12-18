@@ -1,16 +1,21 @@
-## Hi there 👋
+# xaupdk.
 
-<!--
-**xaupdk/xaupdk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`creative technology / open-source / visual culture`
 
-Here are some ideas to get you started:
+Building useful digital tools at the intersection of technology, filmmaking and design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+
+- Local-first media workflows: footage organization, transcription, scene analysis and editing automation.
+- Fast, carefully designed websites with clean, maintainable code.
+- Open-source research and practical experiments in creative technology.
+
+## Principles
+
+Real footage. Thoughtful design. Reproducible workflows. Open documentation.
+
+The repositories here will document actual work, experiments and releases as they become ready.
+
+---
+
+[X](https://x.com/xaupdk) · [TikTok](https://www.tiktok.com/@xaupdk)
